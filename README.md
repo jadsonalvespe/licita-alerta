@@ -7,7 +7,7 @@
 
 **Pequena empresa não perde licitação por falta de preço. Perde porque nem ficou sabendo que ela existia.**
 
-O LicitaAlerta monitora as licitações públicas brasileiras publicadas no [PNCP — Portal Nacional de Contratações Públicas](https://pncp.gov.br/) e avisa a pequena empresa quando abre uma licitação **do ramo dela**, com um resumo em **português simples**: o que estão comprando, quem está comprando, quanto vale, até quando dá para enviar proposta e o link do edital.
+O LicitaAlerta consulta as licitações públicas brasileiras publicadas no [PNCP — Portal Nacional de Contratações Públicas](https://pncp.gov.br/) e mostra à pequena empresa as licitações abertas **do ramo dela**, com um resumo em **português simples**: o que estão comprando, quem está comprando, quanto vale, até quando dá para enviar proposta e o link do edital.
 
 Sem juridiquês. Sem precisar garimpar portal. Sem mensalidade.
 
@@ -33,7 +33,7 @@ Resultado: quem ganha é quem já tem estrutura para monitorar — quase nunca a
 Requer apenas **Python 3.10 ou mais novo**. Nenhuma dependência externa.
 
 ```bash
-git clone https://github.com/jadsonaalvees/licita-alerta.git
+git clone https://github.com/jadsonalvespe/licita-alerta.git
 cd licita-alerta
 ```
 
